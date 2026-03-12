@@ -1,0 +1,13 @@
+name: ci
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+    - name: test
+      run: |
+        echo "Hello World! I'm jjosephoqsmsith"
